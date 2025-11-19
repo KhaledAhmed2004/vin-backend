@@ -1,0 +1,126 @@
+{
+  "vehicle_history_check": {
+    "theft": {
+      "key": "theft",
+      "flag": 0,
+      "status": "No records found"
+    },
+    "flooded": {
+      "key": "flooded",
+      "flag": 0,
+      "status": "No records found"
+    },
+    "burnt": {
+      "key": "burnt",
+      "flag": 0,
+      "status": "No records found"
+    },
+    "accident": {
+      "key": "accident",
+      "flag": 0,
+      "status": "No records found"
+    },
+    "taxi": {
+      "key": "taxi",
+      "flag": 0,
+      "status": "No records found"
+    },
+    "commercial": {
+      "key": "commercial",
+      "flag": 0,
+      "status": "No records found"
+    },
+    "parts_damage_check": {
+      "key": "parts_damage_check",
+      "flag": 0,
+      "status": "No records found"
+    },
+    "odometer_check": {
+      "key": "odometer_check",
+      "flag": 0,
+      "status": "No records found"
+    },
+    "price": {
+      "key": "price",
+      "flag": 0,
+      "value": "No records found"
+    },
+    "vehicle_overview": {
+      "car_type": {
+        "key": "car_type",
+        "flag": 0,
+        "value": "No records found"
+      },
+      "fuel_type": {
+        "key": "fuel_type",
+        "flag": 0,
+        "value": "No records found"
+      },
+      "type_name": {
+        "key": "type_name",
+        "flag": 0,
+        "value": "No records found"
+      },
+      "displacement": {
+        "key": "displacement",
+        "flag": 0,
+        "value": "No records found"
+      },
+      "color": {
+        "key": "color",
+        "flag": 0,
+        "value": "No records found"
+      },
+      "engine_number": {
+        "key": "engine_number",
+        "flag": 0,
+        "value": "No records found"
+      }
+    },
+    "registration_info": {
+      "initial_registration_date": {
+        "key": "initial_registration_date",
+        "flag": 0,
+        "value": "No records found"
+      },
+      "vehicle_age_months": {
+        "key": "vehicle_age_months",
+        "flag": 0,
+        "value": "No records found"
+      },
+      "market_price": {
+        "key": "market_price",
+        "flag": 0,
+        "value": "No records found"
+      },
+      "current_used_price": {
+        "key": "current_used_price",
+        "flag": 0,
+        "value": "No records found"
+      }
+    },
+    "insurance_status_summary":{
+        "key": "insurance_status_summary",
+        "flag": 0,
+        "value": "No records found"
+    },
+    "insurance_claim_summary":{
+        "key": "insurance_claim_summary",
+        "flag": 0,
+        "value": "No records found"
+    },
+    "vehicle_status_summary":{
+        "is_high_risk":{
+            "key": "is_high_risk",
+            "flag": 0,
+            "value": "No records found"
+        },
+        "is_operational":{
+            "key": "is_operational",
+            "flag": 0,
+            "value": "No records found"
+        }
+    }
+        
+  }
+}
