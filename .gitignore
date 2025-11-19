@@ -1,3 +1,35 @@
+# Dependencies
 node_modules
-.vercel
+
+# Build output
 dist
+.vercel
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Service account keys and credentials
+src/config/serviceAccountKey.json
+dist/config/serviceAccountKey.json
+serviceAccountKey.json
+credentials.json
+
+# Secret files
+*.key
+*.pem
+*.p8
+.secrets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
